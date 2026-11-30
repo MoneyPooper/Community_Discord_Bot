@@ -1,0 +1,253 @@
+2026-11-22 14:37:08,474 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-11-22 14:37:08,485 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-11-22 14:37:08,495 | INFO | discord.client | logging in using static token
+2026-11-22 14:37:10,513 | INFO | bot | Loaded cogs.moderation
+2026-11-22 14:37:10,587 | INFO | bot | Loaded cogs.server
+2026-11-22 14:37:10,673 | INFO | bot | Loaded cogs.utility
+2026-11-22 14:37:10,927 | INFO | bot | Loaded cogs.entertainment
+2026-11-22 14:37:10,995 | INFO | bot | Loaded cogs.automation
+2026-11-22 14:37:11,361 | INFO | bot | Loaded cogs.advanced
+2026-11-22 14:37:12,554 | INFO | bot | Synced global application commands
+2026-11-22 14:38:52,365 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-11-22 14:38:52,366 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-11-22 14:38:52,371 | INFO | discord.client | logging in using static token
+2026-11-22 14:38:53,445 | INFO | bot | Loaded cogs.moderation
+2026-11-22 14:38:53,448 | INFO | bot | Loaded cogs.server
+2026-11-22 14:38:53,451 | INFO | bot | Loaded cogs.utility
+2026-11-22 14:38:53,455 | INFO | bot | Loaded cogs.entertainment
+2026-11-22 14:38:53,459 | INFO | bot | Loaded cogs.automation
+2026-11-22 14:38:53,468 | INFO | bot | Loaded cogs.advanced
+2026-11-22 14:38:54,199 | INFO | bot | Synced global application commands
+2026-11-22 14:38:55,097 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: f5154c1c61d250082aaf7e985c576a36).
+2026-11-22 14:38:57,112 | INFO | bot | Ready as GooberBot#2727 (1573938419040653405)
+2026-11-22 14:43:10,009 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\cogs\server.py", line 58, in announce
+    target=channel or i.channel; await target.send(embed=embed("📢 Announcement", message)); await respond(i, f"Announcement sent to {target.mention}.")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\http.py", line 772, in request
+    raise Forbidden(response, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50001): Missing Access
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'announce' raised an exception: Forbidden: 403 Forbidden (error code: 50001): Missing Access
+2026-11-22 14:43:48,167 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-11-22 14:43:48,168 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-11-22 14:43:48,174 | INFO | discord.client | logging in using static token
+2026-11-22 14:43:49,327 | INFO | bot | Loaded cogs.moderation
+2026-11-22 14:43:49,332 | INFO | bot | Loaded cogs.server
+2026-11-22 14:43:49,336 | INFO | bot | Loaded cogs.utility
+2026-11-22 14:43:49,342 | INFO | bot | Loaded cogs.entertainment
+2026-11-22 14:43:49,348 | INFO | bot | Loaded cogs.automation
+2026-11-22 14:43:49,357 | INFO | bot | Loaded cogs.advanced
+2026-11-22 14:43:49,995 | INFO | bot | Synced global application commands
+2026-11-22 14:43:50,852 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: f715a2d4e0858ad569012ce5cc242b96).
+2026-11-22 14:43:52,865 | INFO | bot | Ready as GooberBot#2727 (1573938419040653405)
+2026-11-22 14:45:07,650 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\cogs\server.py", line 58, in announce
+    target=channel or i.channel; await target.send(embed=embed("📢 Announcement", message)); await respond(i, f"Announcement sent to {target.mention}.")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\http.py", line 772, in request
+    raise Forbidden(response, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50001): Missing Access
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'announce' raised an exception: Forbidden: 403 Forbidden (error code: 50001): Missing Access
+2026-11-22 15:04:08,988 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\cogs\server.py", line 58, in announce
+    target=channel or i.channel; await target.send(embed=embed("📢 Announcement", message)); await respond(i, f"Announcement sent to {target.mention}.")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\http.py", line 772, in request
+    raise Forbidden(response, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'announce' raised an exception: Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+2026-11-22 15:05:54,290 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\cogs\server.py", line 58, in announce
+    target=channel or i.channel; await target.send(embed=embed("📢 Announcement", message)); await respond(i, f"Announcement sent to {target.mention}.")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\http.py", line 772, in request
+    raise Forbidden(response, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'announce' raised an exception: Forbidden: 403 Forbidden (error code: 50013): Missing Permissions
+2026-11-22 15:07:27,474 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-11-22 15:07:27,474 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-11-22 15:07:27,477 | INFO | discord.client | logging in using static token
+2026-11-22 15:07:28,491 | INFO | bot | Loaded cogs.moderation
+2026-11-22 15:07:28,496 | INFO | bot | Loaded cogs.server
+2026-11-22 15:07:28,499 | INFO | bot | Loaded cogs.utility
+2026-11-22 15:07:28,505 | INFO | bot | Loaded cogs.entertainment
+2026-11-22 15:07:28,530 | INFO | bot | Loaded cogs.automation
+2026-11-22 15:07:28,553 | INFO | bot | Loaded cogs.advanced
+2026-11-22 15:07:29,121 | INFO | bot | Synced global application commands
+2026-11-22 15:07:29,960 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: c03dbc23f52208b776d9d2e26c525b86).
+2026-11-22 15:07:31,963 | INFO | bot | Ready as GooberBot#2727 (1573938419040653405)
+2026-11-22 15:35:44,299 | INFO | discord.gateway | Shard ID None has successfully RESUMED session c03dbc23f52208b776d9d2e26c525b86.
+2026-11-22 17:38:17,368 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\cogs\server.py", line 58, in announce
+    target=channel or i.channel; await target.send(embed=embed("📢 Announcement", message)); await respond(i, f"Announcement sent to {target.mention}.")
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Documents\Safe Folder\discord_bot_project\utils\common.py", line 17, in respond
+    await interaction.response.send_message(content=content, embed=embed_obj, ephemeral=ephemeral)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\interactions.py", line 1085, in send_message
+    data = await adapter.create_interaction_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\webhook\async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'announce' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2026-11-22 18:37:55,417 | INFO | discord.gateway | Shard ID None has successfully RESUMED session c03dbc23f52208b776d9d2e26c525b86.
+2026-11-22 20:07:52,205 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 880, in _invoke_with_namespace
+    if not await self._check_can_run(interaction):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in _check_can_run
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\utils.py", line 723, in async_all
+    for elem in gen:
+                ^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in <genexpr>
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+                           ~^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\checks.py", line 340, in predicate
+    raise MissingPermissions(missing)
+discord.app_commands.errors.MissingPermissions: You are missing Manage Messages permission(s) to run this command.
+2026-11-22 20:07:58,806 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 880, in _invoke_with_namespace
+    if not await self._check_can_run(interaction):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in _check_can_run
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\utils.py", line 723, in async_all
+    for elem in gen:
+                ^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in <genexpr>
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+                           ~^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\checks.py", line 340, in predicate
+    raise MissingPermissions(missing)
+discord.app_commands.errors.MissingPermissions: You are missing Manage Messages permission(s) to run this command.
+2026-11-22 20:08:06,445 | ERROR | discord.app_commands.tree | Ignoring exception in command 'announce'
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 880, in _invoke_with_namespace
+    if not await self._check_can_run(interaction):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in _check_can_run
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\utils.py", line 723, in async_all
+    for elem in gen:
+                ^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\commands.py", line 1018, in <genexpr>
+    return await async_all(f(interaction) for f in predicates)  # type: ignore
+                           ~^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python315\Lib\site-packages\discord\app_commands\checks.py", line 340, in predicate
+    raise MissingPermissions(missing)
+discord.app_commands.errors.MissingPermissions: You are missing Manage Messages permission(s) to run this command.
+2026-11-22 22:09:44,902 | INFO | discord.gateway | Shard ID None has successfully RESUMED session c03dbc23f52208b776d9d2e26c525b86.
+2026-11-22 22:48:08,162 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-11-22 22:48:08,163 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-11-22 22:48:08,167 | INFO | discord.client | logging in using static token
+2026-11-22 22:48:11,552 | INFO | bot | Loaded cogs.moderation
+2026-11-22 22:48:11,558 | INFO | bot | Loaded cogs.server
+2026-11-22 22:48:11,563 | INFO | bot | Loaded cogs.utility
+2026-11-22 22:48:11,567 | INFO | bot | Loaded cogs.entertainment
+2026-11-22 22:48:11,574 | INFO | bot | Loaded cogs.automation
+2026-11-22 22:48:11,582 | INFO | bot | Loaded cogs.advanced
+2026-11-22 22:48:12,242 | INFO | bot | Synced global application commands
+2026-11-22 22:48:13,710 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 7ce32239ea39e5eb03644e029f02516d).
+2026-11-22 22:48:15,729 | INFO | bot | Ready as GooberBot#2727 (1573938419040653405)

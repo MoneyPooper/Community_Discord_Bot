@@ -1,0 +1,156 @@
+{
+  "discord_bot_project": {
+    ".env copy.example": [
+      {
+        "date": "2026-11-22T05:41:47.162Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 0
+      }
+    ],
+    ".env": [
+      {
+        "date": "2026-11-22T05:44:31.969Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 9
+      },
+      {
+        "date": "2026-11-22T05:45:23.941Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 52
+      },
+      {
+        "date": "2026-11-22T06:12:00.388Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 1595
+      },
+      {
+        "date": "2026-11-22T06:12:10.553Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 12
+      },
+      {
+        "date": "2026-11-22T06:12:59.265Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 49
+      },
+      {
+        "date": "2026-11-22T06:15:06.314Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 126
+      },
+      {
+        "date": "2026-11-22T06:17:09.094Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 124
+      },
+      {
+        "date": "2026-11-22T06:18:10.150Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 61
+      },
+      {
+        "date": "2026-11-22T06:34:49.398Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 999
+      },
+      {
+        "date": "2026-11-22T06:36:34.278Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 105
+      },
+      {
+        "date": "2026-11-22T06:37:30.220Z",
+        "user": {
+          "name": "Unknown",
+          "email": "unknown@example.com"
+        },
+        "timeSpent": 56
+      }
+    ],
+    ".env.example": [
+      {
+        "date": "2026-11-30T00:02:11.654Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 27
+      },
+      {
+        "date": "2026-11-30T00:02:16.461Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 60
+      },
+      {
+        "date": "2026-11-30T00:03:01.195Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 54
+      }
+    ],
+    "README.md": [
+      {
+        "date": "2026-11-30T00:03:18.227Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 7
+      },
+      {
+        "date": "2026-11-30T00:03:56.936Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 41
+      },
+      {
+        "date": "2026-11-30T00:04:16.368Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 19
+      }
+    ]
+  }
+}
